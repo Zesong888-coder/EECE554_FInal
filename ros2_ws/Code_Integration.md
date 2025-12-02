@@ -2,7 +2,7 @@
 
 ## Modify approach_controller_node.py
 
-The visual servo team needs to ADD these lines to their `approach_controller_node.py`:
+ADD these lines to `approach_controller_node.py`:
 
 ### Add at top with other imports:
 ```python
