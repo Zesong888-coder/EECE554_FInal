@@ -1,0 +1,24 @@
+[5.726s] Invoking command in '/home/vboxuser/ros2_ws/src/mission_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vboxuser/ros2_ws/build/mission_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vboxuser/ros2_ws/install/mission_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mission_control build --build-base /home/vboxuser/ros2_ws/build/mission_control/build install --record /home/vboxuser/ros2_ws/build/mission_control/install.log --single-version-externally-managed install_data
+[6.298s] running egg_info
+[6.351s] writing ../../build/mission_control/mission_control.egg-info/PKG-INFO
+[6.421s] writing dependency_links to ../../build/mission_control/mission_control.egg-info/dependency_links.txt
+[6.436s] writing entry points to ../../build/mission_control/mission_control.egg-info/entry_points.txt
+[6.439s] writing requirements to ../../build/mission_control/mission_control.egg-info/requires.txt
+[6.451s] writing top-level names to ../../build/mission_control/mission_control.egg-info/top_level.txt
+[6.581s] reading manifest file '../../build/mission_control/mission_control.egg-info/SOURCES.txt'
+[6.582s] writing manifest file '../../build/mission_control/mission_control.egg-info/SOURCES.txt'
+[6.584s] running build
+[6.584s] running build_py
+[6.584s] copying mission_control/state_machine.py -> /home/vboxuser/ros2_ws/build/mission_control/build/lib/mission_control
+[6.584s] running install
+[6.607s] running install_lib
+[6.643s] copying /home/vboxuser/ros2_ws/build/mission_control/build/lib/mission_control/state_machine.py -> /home/vboxuser/ros2_ws/install/mission_control/lib/python3.12/site-packages/mission_control
+[6.650s] byte-compiling /home/vboxuser/ros2_ws/install/mission_control/lib/python3.12/site-packages/mission_control/state_machine.py to state_machine.cpython-312.pyc
+[6.657s] running install_data
+[6.659s] running install_egg_info
+[6.717s] removing '/home/vboxuser/ros2_ws/install/mission_control/lib/python3.12/site-packages/mission_control-1.0.0-py3.12.egg-info' (and everything under it)
+[6.717s] Copying ../../build/mission_control/mission_control.egg-info to /home/vboxuser/ros2_ws/install/mission_control/lib/python3.12/site-packages/mission_control-1.0.0-py3.12.egg-info
+[6.718s] running install_scripts
+[6.999s] Installing state_machine script to /home/vboxuser/ros2_ws/install/mission_control/bin
+[7.025s] writing list of installed files to '/home/vboxuser/ros2_ws/build/mission_control/install.log'
+[7.156s] Invoked command in '/home/vboxuser/ros2_ws/src/mission_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vboxuser/ros2_ws/build/mission_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vboxuser/ros2_ws/install/mission_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mission_control build --build-base /home/vboxuser/ros2_ws/build/mission_control/build install --record /home/vboxuser/ros2_ws/build/mission_control/install.log --single-version-externally-managed install_data

@@ -1,0 +1,28 @@
+running egg_info
+writing ../../build/mission_control/mission_control.egg-info/PKG-INFO
+writing dependency_links to ../../build/mission_control/mission_control.egg-info/dependency_links.txt
+writing entry points to ../../build/mission_control/mission_control.egg-info/entry_points.txt
+writing requirements to ../../build/mission_control/mission_control.egg-info/requires.txt
+writing top-level names to ../../build/mission_control/mission_control.egg-info/top_level.txt
+reading manifest file '../../build/mission_control/mission_control.egg-info/SOURCES.txt'
+writing manifest file '../../build/mission_control/mission_control.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+creating /home/vboxuser/ros2_ws/install/mission_control/lib/python3.12/site-packages/mission_control
+copying /home/vboxuser/ros2_ws/build/mission_control/build/lib/mission_control/__init__.py -> /home/vboxuser/ros2_ws/install/mission_control/lib/python3.12/site-packages/mission_control
+copying /home/vboxuser/ros2_ws/build/mission_control/build/lib/mission_control/state_machine.py -> /home/vboxuser/ros2_ws/install/mission_control/lib/python3.12/site-packages/mission_control
+byte-compiling /home/vboxuser/ros2_ws/install/mission_control/lib/python3.12/site-packages/mission_control/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/vboxuser/ros2_ws/install/mission_control/lib/python3.12/site-packages/mission_control/state_machine.py to state_machine.cpython-312.pyc
+running install_data
+creating /home/vboxuser/ros2_ws/install/mission_control/share/ament_index
+creating /home/vboxuser/ros2_ws/install/mission_control/share/ament_index/resource_index
+creating /home/vboxuser/ros2_ws/install/mission_control/share/ament_index/resource_index/packages
+copying resource/mission_control -> /home/vboxuser/ros2_ws/install/mission_control/share/ament_index/resource_index/packages
+copying package.xml -> /home/vboxuser/ros2_ws/install/mission_control/share/mission_control
+running install_egg_info
+Copying ../../build/mission_control/mission_control.egg-info to /home/vboxuser/ros2_ws/install/mission_control/lib/python3.12/site-packages/mission_control-1.0.0-py3.12.egg-info
+running install_scripts
+Installing state_machine script to /home/vboxuser/ros2_ws/install/mission_control/bin
+writing list of installed files to '/home/vboxuser/ros2_ws/build/mission_control/install.log'
